@@ -559,7 +559,7 @@ details[open].kg-kent, details[open].kg-supe, details[open].kg-dropdown {
 /* Header tooltips go under the header */
 
 .kg-header p .kg-tt-wrapper .kg-tt-hover:hover + .kg-tooltip {
-  top: 250%;
+  top: 300%;
 }
 
 /* Description list, currently only used on Commander Pierce */
