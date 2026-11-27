@@ -532,14 +532,16 @@ details[open].kg-kent, details[open].kg-supe, details[open].kg-dropdown {
   opacity: 0;
   min-width: 150%;
   --background: alpha(from var(--color-bg) / 66%);
-  background: #1a1a1aaa;
-  backdrop-filter: blur(7px);
+  background: linear-gradient(135deg, #0000002a, #000000aa);
   border-radius: 6px;
   color: var(--cs-color-white);
   padding: 6px 10px;
   transform: translate(-50%, -95%);
   transition: opacity 0.2s, transform 0.4s;
   z-index: -1000;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px 0 #0000005e;
+  border: 1px solid #ffffff2e;
 }
 
 .kg-tt-wrapper {
