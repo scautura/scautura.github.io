@@ -88,11 +88,8 @@
   font-family: "Michroma", sans-serif;
 }
 
-.kg-font-suc {
-  font-family: "Stint Ultra Condensed", serif;
-  transform: scaleX(1.8);
-  font-weight: 200;
-  font-synthesis: weight small-caps style position;
+.kg-font-oxa {
+  font-family: "Oxanium", sans-serif;
 }
 
 .kg-font-arvo {
@@ -110,6 +107,13 @@
     "SCAN" random(-20, 20, 1),
     "XELA" random(-100, 100, 1),
     "YELA" random(-100, 100, 1);
+}
+
+.kg-font-suc {
+  font-family: "Stint Ultra Condensed", serif;
+  transform: scaleX(1.8);
+  font-weight: 200;
+  font-synthesis: weight small-caps style position;
 }
 
 /* Default variables */
