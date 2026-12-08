@@ -563,7 +563,18 @@ details[open].kg-kent, details[open].kg-supe, details[open].kg-dropdown {
 /* Header tooltips go under the header */
 
 .kg-header p .kg-tt-wrapper .kg-tt-hover:hover + .kg-tooltip {
-  top: 300%;
+  top: 750%;
+}
+
+span.kg-tt-hover {
+  text-decoration: underline dashed;
+  text-underline-offset: 3px;
+}
+
+.kg-header p .kg-tt-wrapper .kg-tt-hover:hover + .kg-tooltip {
+  top: 700%;
+  width: 200%;
+  background: linear-gradient(135deg, #0000009a, #000000ca);
 }
 
 /* Description list, currently only used on Commander Pierce */
