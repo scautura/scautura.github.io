@@ -102,6 +102,7 @@
 
 .kg-font-ab {
   font-family: "Archivo Black", sans-serif;
+  font-synthesis: weight small-caps style position;
 }
 
 .kg-font-64c {
