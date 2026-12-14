@@ -279,9 +279,8 @@ div.icons img, div.kg-icons img {
 }
 
 .cs-bubble-gallery img.kg-tooltip {
-  max-width: calc(var(--thumb-size) * var(--kg-scale) * 2);
-  max-height: calc(var(--thumb-size) * var(--kg-scale) * 2);
-}
+  max-width: min(calc(var(--thumb-size) * var(--kg-scale) * 2), 80vw);
+  max-height: min(calc(var(--thumb-size) * var(--kg-scale) * 2), 80vh);}
 
 /* Change gallery from 3 to 4 columns */
 
