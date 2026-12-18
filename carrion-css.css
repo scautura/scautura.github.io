@@ -105,6 +105,10 @@
   font-synthesis: weight small-caps style;
 }
 
+.kg-font-go {
+  font-family: "Gasoek One", sans-serif;
+}
+
 .kg-font-64c {
   font-family: "Sixtyfour Convergence", sans-serif;
   font-variation-settings:
